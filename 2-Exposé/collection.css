@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    border-bottom: solid 1px;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    background:#0f0f0f;
+    color: rgb(231, 225, 225);
+    top: 0;
+    left: 0;
+    
+}
+#actif{
+    color: rgb(196, 2, 2);
+    text-decoration: underline;
+}
+div img{
+    height: 50px;
+    border-radius: 100%;
+    margin-left: 5px;
+    width: 170px;
+}
+.details{
+    justify-content: center;
+    text-decoration: none;
+    margin-left: 43pc;
+    margin-top: 12px;
+
+}
+.details a{
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    
+}
+.details a:hover{
+    color: rgb(250, 53, 53);
+    text-decoration: underline;
+}
+.head{
+    margin-top: 43px;
+    left: 0;
+    width: 100%;
+    height: 21px;
+    background-color: rgb(230, 56, 56);
+    color: white;
+    position: fixed;
+    text-align: center;  
+}
+.head p{
+    margin-top: 1.5px; 
+}
+body{
+    padding: 10px;
+}
+
+
+/*====================== Corps spéciphique ===================*/
+/* ============================== collecction ===================================*/
+details{
+    height: auto;
+    border-radius: 20px;
+    margin-top: 50px; padding: 01px;
+    background:  linear-gradient(235deg,rgb(14, 13, 13), rgb(114, 109, 109));
+    background-size: 200% 200%;
+    animation: bouge 3s ease infinite; 
+}
+@keyframes bouge{
+    0% {background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+}
+section{
+    background:  rgb(29, 29, 29);
+    padding:8px;
+    border-radius: 10px;
+    margin-top: 96px;
+}
+
+.carte-image img{
+   height:150px; 
+}
+.carte-image p{
+    color: white;
+    background: rgb(100, 96, 96);
+    border-radius: 2px;
+}
+summary{
+    padding: 30px;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: white;    
+}
+details h1{
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 30px;
+    color: white;
+}
+.carte1{
+    padding: 50px; 
+    flex: 0 0 280px;
+    margin-top: 30px;
+    margin-left: 430px;
+    margin-right: 100px;
+    width: 360px;
+    border-radius: 16px;
+    background: #0f0f0f;
+    overflow: hidden;
+    scroll-snap-align: start;
+    display: flex;
+    flex-wrap:wrap ;
+    gap: 07px;
+}
+.carte1 div{
+    background: rgb(100, 96, 96);
+    border-radius: 46%;
+}
+
+
+footer{
+    text-align: center;
+    background: #0f0f0f;
+    color: white;
+    border-radius: 15px;
+}
+footer p{
+    text-align: center;
+}
+footer a{
+    color: #0f0f0f;
+    padding: 5px;
+}
+footer h6{
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 15px;
+    font-size: 17px;
+    padding: 20px;
+}
+/* ===================== Adapter aux mobile ======================== */
+@media screen and  (max-width: 800px)  {
+     header{
+        flex-direction: column;
+        border-bottom: solid 1px;
+        height: 70px;
+        text-align: center;
+        width: 100%;
+        position: fixed;
+        background:#0f0f0f;
+        color: rgb(231, 225, 225);
+        top: 0;
+        left: 0;
+    }
+    header img{
+        height: 20px;
+        width: 126px;
+        border-radius: 100%;
+        
+        margin-top: 5px;
+    }
+    .details{
+        justify-content: center;
+        text-decoration: none;
+        margin-left: 1pc;
+        margin-top: 4px;
+        font-size: 14px;
+        
+    }
+    .details a{
+        color: white;
+        text-decoration: none;
+         padding: 5px;
+         text-align: center;
+        font-size: 13px;
+    }
+    .head{
+        margin-top: 65px;
+        left: 0;
+        width: 100%;
+        height: 21px;
+        background-color: rgb(230, 56, 56);
+        color: white;
+        position: fixed;
+        text-align: center;  
+    }
+    .head p{
+        margin-top: 1.5px; 
+        font-size: 14px;
+    }
+    .carte1{
+        margin-left: 7px;
+        width: 300px;
+        margin-left: 50px;
+        padding-left: 0;
+    }
+   .carte1 div{
+          background: transparent ;
+   }
+    .carte-image{
+        width: 90px;
+        height: 90px;
+        padding: 10px;
+        
+        margin: 18px;
+        margin-bottom: 20px;
+        margin-top: 6px;
+    }
+    .carte-image img{
+        width: 105px;
+      
+        height: 105px;
+    }
+    .carte-image p{
+        font-size: 12px;
+    }
+}
